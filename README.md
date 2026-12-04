@@ -1,2 +1,10 @@
-# fluidodj-installers
-fluidodj-installers
+# FluidoDJ installers
+
+Free 7-day trial builds of **FluidoDJ**, DJ software for parties on Windows 10/11 (x64).
+After the trial, buy a licence key at https://ideapixel.com.ar/#fluidodj and enter it in the app.
+
+| Version | Installer | Portable |
+|---|---|---|
+| 1.2.1 | [FluidoDJ-1.2.1-Setup.exe](1.2.1/FluidoDJ-1.2.1-Setup.exe) | [FluidoDJ-1.2.1-portable-x64.zip](1.2.1/FluidoDJ-1.2.1-portable-x64.zip) |
+
+Checksums: [1.2.1/SHA256SUMS.txt](1.2.1/SHA256SUMS.txt)
