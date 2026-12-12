@@ -5,7 +5,8 @@ After the trial, buy a licence key at https://ideapixel.com.ar/#fluidodj and ent
 
 | Version | Installer | Portable |
 |---|---|---|
+| 1.5.0 | [FluidoDJ-1.5.0-Setup.exe](1.5.0/FluidoDJ-1.5.0-Setup.exe) | [FluidoDJ-1.5.0-portable-x64.zip](1.5.0/FluidoDJ-1.5.0-portable-x64.zip) |
 | 1.4.0 | [FluidoDJ-1.4.0-Setup.exe](1.4.0/FluidoDJ-1.4.0-Setup.exe) | [FluidoDJ-1.4.0-portable-x64.zip](1.4.0/FluidoDJ-1.4.0-portable-x64.zip) |
 | 1.2.1 | [FluidoDJ-1.2.1-Setup.exe](1.2.1/FluidoDJ-1.2.1-Setup.exe) | [FluidoDJ-1.2.1-portable-x64.zip](1.2.1/FluidoDJ-1.2.1-portable-x64.zip) |
 
-Checksums: [1.4.0/SHA256SUMS.txt](1.4.0/SHA256SUMS.txt), [1.2.1/SHA256SUMS.txt](1.2.1/SHA256SUMS.txt)
+Checksums: [1.5.0/SHA256SUMS.txt](1.5.0/SHA256SUMS.txt), [1.4.0/SHA256SUMS.txt](1.4.0/SHA256SUMS.txt), [1.2.1/SHA256SUMS.txt](1.2.1/SHA256SUMS.txt)
