@@ -1,0 +1,2 @@
+e8e853fda24104a6c0268bdccd90be61045a002f6f7440855ac29618daad54da  FluidoDJ-1.4.0-Setup.exe
+d1c9e75042821c67b30ea0d6e9f172280cd3b236cfd7b0b7e19e898ec2f8a069  FluidoDJ-1.4.0-portable-x64.zip

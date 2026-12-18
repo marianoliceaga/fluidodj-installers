@@ -1,0 +1,2 @@
+5c171e2c38bde84216acb3561e790537b3f408e5cc217eaaf34a1d0fdc31f687  FluidoDJ-1.2.1-Setup.exe
+2d7fa3f255271d7d25d0749382ff44ca34e9f1de9e10159b9f2cf7b30e075531  FluidoDJ-1.2.1-portable-x64.zip
