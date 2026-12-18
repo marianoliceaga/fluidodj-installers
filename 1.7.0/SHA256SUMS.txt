@@ -1,0 +1,2 @@
+e463f891aacd0d04d60c8ca160ef83fe005f525ba4626546977fcd05d7500e4c  FluidoDJ-1.7.0-portable-x64.zip
+cc4b48965baf0deae62d436a555d68ca9e996b49c08664c4b2e427ec096bf2ce  FluidoDJ-1.7.0-Setup.exe
